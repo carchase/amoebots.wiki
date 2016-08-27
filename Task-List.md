@@ -1,6 +1,6 @@
 Carter
-* Do stuff Kim Said
-* Enter Time in Log
+* Do stuff Kim Said DONE!
+* Enter Time in Log DONE!
 * Proposal Draft
 * Slides Draft
 
