@@ -6,7 +6,7 @@ Carter
 
 Ben
 * Enter Time in Log
-* Review Drafts
+* Review Drafts DONE!
 * Work on Simulator
 
 Jeff
