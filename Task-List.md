@@ -5,9 +5,9 @@ Carter
 * Slides Draft DONE!
 
 Ben
-* Enter Time in Log
+* Enter Time in Log DONE!
 * Review Drafts DONE!
-* Work on Simulator
+* Work on Simulator DONE!
 
 Jeff
 * Enter Time in Log
