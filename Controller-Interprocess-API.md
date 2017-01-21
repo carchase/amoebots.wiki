@@ -10,14 +10,14 @@ All processes communicate through queues.  Messages pushed into queues should be
 # Categories
 
 ## INFO
-Messages of the category "INFO" contain the following dictionary in the data field.
+Messages of the category "INFO" contain the following dictionary in the data field.  INFO messages are used to transit logs to main.
 
     {
         'message': // A string containing the log message.
     }
 
 ## ERROR
-Messages of the category "ERROR" contain the following dictionary in the data field.
+Messages of the category "ERROR" contain the following dictionary in the data field.  ERROR messages are used to transmit errors to main.
 
     {
         'message': // A string containing the error message.
