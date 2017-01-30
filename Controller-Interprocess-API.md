@@ -8,6 +8,7 @@ All processes communicate through queues.  Messages pushed into queues should be
     }
 
 # Categories
+All messages are categorized using one of the categories below.  The category determines the structure of the dictionary in 'data'.
 
 ## INFO
 Messages of the category "INFO" contain the following dictionary in the data field.  INFO messages are used to transit logs to main.
