@@ -13,3 +13,10 @@ Command is a number indicating the command the Arduino should execute. Intensity
 6. Move the arm down at the specified speed for the specified time. EX: `6 150 500 // Move arm down for .5 seconds with a speed of 150.`
 
 (Command 99 pings the robot and takes no extra arguments).
+
+## Response
+The Arduinos return JSON strings containing the results of the request.  The JSON follows the format given below
+
+    {
+        status: // A number indicating the result of the command
+    }
