@@ -4,8 +4,6 @@ All Arduinos will communicate with the controller using a "request-response" arc
 
 Command is a number indicating the command the Arduino should execute. Intensity is a number (100 - 255) that indicates the speed/power with which the command should be executed. Duration is a number that indicates the amount of time (in milliseconds) that the command should consume.  The current list of commands is shown below, intensity and duration is optional for some commands.
 
-Responses from the robots will be a JSON format.  The generic JSON object is shown below.
-
 The Arduinos return JSON strings containing the results of the request.  The JSON follows the format given below
 
     {
