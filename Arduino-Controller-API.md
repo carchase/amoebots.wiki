@@ -18,7 +18,6 @@ Command is a number indicating the command the Arduino should execute. Intensity
 The Arduinos return JSON strings containing the results of the request.  The JSON follows the format given below
 
     {
-        status: // A HTTP code indicating the result. 200 = OK, 500 = Error
         content: // Indicates the expected content of the data field.  json or text
         data: // The data returned by the robot.  The type of data is given by content
     }
