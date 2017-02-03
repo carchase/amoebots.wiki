@@ -64,7 +64,7 @@ Example Response
         content: "text",
         data:  "Turning Right for 500"
     }
-## 5. Move Arm Up
+## 5. Arm Up
 Moves the arm up at the specified speed for the specified time. 
 
 Example Command
@@ -77,7 +77,7 @@ Example Response
         content: "text",
         data:  "Moving the arm in direction 1 for 1000"
     }
-## 6. Move Arm Down
+## 6. Arm Down
 Moves the arm down at the specified speed for the specified time. 
 
 Example Command
@@ -91,7 +91,7 @@ Example Response
         data:  "Moving the arm in direction 2 for 500"
     }
 
-## 99. Robot Info
+## 99. Info
 Pings the robot and takes no extra arguments.
 
 Example Command
