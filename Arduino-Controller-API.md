@@ -4,15 +4,103 @@ All Arduinos will communicate with the controller using a "request-response" arc
 
 Command is a number indicating the command the Arduino should execute. Intensity is a number (100 - 255) that indicates the speed/power with which the command should be executed. Duration is a number that indicates the amount of time (in milliseconds) that the command should consume.  The current list of commands is shown below, intensity and duration is optional for some commands.
 
-## Commands
-1. Move forward with the specified speed for the specified time. EX: `1 100 5000 // Move forward for 5 seconds with a speed of 100.`
-2. Move backward with the specified speed for the specified time. EX: `2 200 10000 // Move backward for 10 seconds with a speed of 200.`
-3. Turn left with the specified speed for the specified time. EX: `3 200 1000 // Turn left for 1 second with a speed of 200.`
-4. Turn right with the specified speed for the specified time. EX: `4 150 500 // Turn right for .5 seconds with a speed of 150.`
-5. Move the arm up at the specified speed for the specified time. EX: `5 200 1000 // Move arm up for 1 second with a speed of 200.`
-6. Move the arm down at the specified speed for the specified time. EX: `6 150 500 // Move arm down for .5 seconds with a speed of 150.`
+# Commands
+## 1. Forward
+Moves forward with the specified speed for the specified time. 
 
-(Command 99 pings the robot and takes no extra arguments).
+Example Command 
+
+`1 100 5000`
+
+Example Response
+
+    {
+        content: "text",
+        data:  "Moving Forward for 5000"
+    }
+## 2. Backward
+Moves backward with the specified speed for the specified time. 
+
+Example Command 
+
+`2 200 10000`
+
+Example Response
+
+    {
+        content: "text",
+        data:  "Moving Backward for 10000"
+    }
+## 3. Left
+Turns left with the specified speed for the specified time. 
+
+Example Command
+
+`3 200 1000`
+
+Example Response
+
+    {
+        content: "text",
+        data:  "Turning Left for 1000"
+    }
+## 4. Right
+Turns right with the specified speed for the specified time. 
+
+Example Command
+
+`4 150 500`
+
+Example Response
+
+    {
+        content: "text",
+        data:  "Turning Right for 500"
+    }
+## 5. Move Arm Up
+Moves the arm up at the specified speed for the specified time. 
+
+Example Command
+
+`5 200 1000`
+
+Example Response
+
+    {
+        content: "text",
+        data:  "Moving the arm in direction 1 for 1000"
+    }
+## 6. Move Arm Down
+Moves the arm down at the specified speed for the specified time. 
+
+Example Command
+
+`6 150 500`
+
+Example Response
+
+    {
+        content: "text",
+        data:  "Moving the arm in direction 2 for 500"
+    }
+
+## 99. Robot Info
+Pings the robot and takes no extra arguments.
+
+Example Command
+
+`99 0 0`
+
+Example Response
+
+    {
+        content: "json",
+        data:  {
+            type: "eyebot" // Could also be 'smore'
+            id: "eyebot-1" // Some ID that can be used if needed
+        }
+    }
+
 
 ## Response
 The Arduinos return JSON strings containing the results of the request.  The JSON follows the format given below
