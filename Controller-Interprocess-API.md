@@ -44,9 +44,10 @@ Messages of the category "MOVEMENT" contain the following dictionary in the data
     }
 
 ## RESPONSE
-Messages of the category "RESPONSE" contain the following dictionary in the data field.  RESPONSE messages are used to wrap data returned by robots, can include success messages and sensor information.
+Messages of the category "RESPONSE" contain the following dictionary in the data field.  RESPONSE messages are used to wrap data returned by robots, can include success messages and sensor information. See Here for details on the response message [here](https://github.com/car-chase/amoebots/wiki/Arduino-Controller-API)
 
     {
-        'message': // A string containing the robot's response.
+        content: // Indicates the expected content of the data field.  json or text
+        data: // The data returned by the robot.  The type of data is given by content
     }
 
