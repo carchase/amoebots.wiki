@@ -1,8 +1,8 @@
-All Arduinos will communicate with the controller using a "request-response" architecture.  This means that the Arduinos will never "push" data to the controller, but will only respond with data when the controller requests it.  All requests are strings of 3 numbers separated by a space following the format below.
+All Arduinos will communicate with the controller using a "request-response" architecture.  This means that the Arduinos will never "push" data to the controller, but will only respond with data when the controller requests it.  All requests are strings of 2 numbers separated by a space following the format below.
 
-    <command> <intensity> <duration>
+    <command> <magnitude>
 
-Command is a number indicating the command the Arduino should execute. Intensity is a number (100 - 255) that indicates the speed/power with which the command should be executed. Duration is a number that indicates the amount of time (in milliseconds) that the command should consume.  The current list of commands is shown below, intensity and duration is optional for some commands.
+Command is a number indicating the command the Arduino should execute. Magnitude is a number that indicates the distance/degrees the action should consume.  The current list of commands is shown below, magnitude is optional for some commands.
 
 The Arduinos return JSON strings containing the results of the request.  The JSON follows the format given below
 
@@ -13,90 +13,115 @@ The Arduinos return JSON strings containing the results of the request.  The JSO
 
 # Commands
 ## 1. Forward
-Moves forward with the specified speed for the specified time. 
+Moves forward the specified distance. 
 
 Example Command 
 
-`1 100 5000`
+`1 10`
 
 Example Response
 
     {
         content: "text",
-        data:  "Moving Forward for 5000"
+        data:  "Moving Forward 10 cm"
     }
 ## 2. Backward
-Moves backward with the specified speed for the specified time. 
+Moves backward the specified distance. 
 
 Example Command 
 
-`2 200 10000`
+`2 20`
 
 Example Response
 
     {
         content: "text",
-        data:  "Moving Backward for 10000"
+        data:  "Moving Backward 20 cm"
     }
 ## 3. Left
-Turns left with the specified speed for the specified time. 
+Turns left the specified degrees. 
 
 Example Command
 
-`3 200 1000`
+`3 20`
 
 Example Response
 
     {
         content: "text",
-        data:  "Turning Left for 1000"
+        data:  "Turning Left 20 degrees"
     }
 ## 4. Right
-Turns right with the specified speed for the specified time. 
+Turns right the specified degrees. 
 
 Example Command
 
-`4 150 500`
+`4 15`
 
 Example Response
 
     {
         content: "text",
-        data:  "Turning Right for 500"
+        data:  "Turning Right 15 degrees"
     }
 ## 5. Arm Up
-Moves the arm up at the specified speed for the specified time. 
+Moves the arm up the specified degrees. 
 
 Example Command
 
-`5 200 1000`
+`5 20`
 
 Example Response
 
     {
         content: "text",
-        data:  "Moving the arm in direction 1 for 1000"
+        data:  "Moving the arm in direction 1 20 degrees"
     }
 ## 6. Arm Down
-Moves the arm down at the specified speed for the specified time. 
+Moves the arm down the specified degrees. 
 
 Example Command
 
-`6 150 500`
+`6 15`
 
 Example Response
 
     {
         content: "text",
-        data:  "Moving the arm in direction 2 for 500"
+        data:  "Moving the arm in direction 2 15 degrees"
     }
+## 7. Arm Spin
+Spins the arm in direction 1 the specified degrees. 
 
+Example Command
+
+`7 15`
+
+Example Response
+
+    {
+        content: "text",
+        data:  "Spin the arm in direction 1 15 degrees"
+    }
+## 8. Arm Down
+Spins the arm in direction 2 the specified degrees. 
+
+Example Command
+
+`8 25`
+
+Example Response
+
+    {
+        content: "text",
+        data:  "Spin the arm in direction 2 25 degrees"
+    }
 ## 99. Info
 Pings the robot and takes no extra arguments.
 
 Example Command
 
-`99 0 0`
+`99 0`
 
 Example Response
 
