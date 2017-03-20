@@ -30,8 +30,16 @@ The Arduinos return JSON strings containing the results of the request.  The JSO
 			"b":{"x":*, "y":*, "w":*, "h":*},
 			"c":{"x":*, "y":*, "w":*, "h":*},
 			"d":{"x":*, "y":*, "w":*, "h":*},
-			.....}
+			.....
+    }
 
+## sensor-simulator
+
+    {
+        "content": "sensor-simulator",
+        "id": "robot-1",
+        "data": { "x":*, "y":*, "heading":* }
+    }
 ## unsupported
 
     {
