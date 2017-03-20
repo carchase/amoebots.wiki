@@ -28,6 +28,13 @@ The Arduinos return JSON strings containing the results of the request.  The JSO
         "id": "camera-1"
         "data":  []
     }
+
+## unsupported
+
+    {
+        "content": "unsupported",
+        "data": "command not supported"
+    }
 # Claimed Robot Commands
 ### 1. Forward (content="text")
 ### 2. Backward (content="text")
