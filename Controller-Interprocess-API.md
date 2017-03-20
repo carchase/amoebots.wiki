@@ -39,8 +39,7 @@ Messages of the category "MOVEMENT" contain the following dictionary in the data
     {
         'message': // A string description of the movement command.
         'command': // A number corresponding to the robot's API.
-        'velocity': // The speed the robot should use, number between 0-255.
-        'duration': // The amount of time (in seconds) that the command should execute.
+        'magnitude': // The distance/degrees to execute.
     }
 
 ## RESPONSE
