@@ -26,8 +26,11 @@ The Arduinos return JSON strings containing the results of the request.  The JSO
     {
         "content": "sensor-camera",
         "id": "camera-1"
-        "data":  []
-    }
+        "data": 	{"a":{"x":*, "y":*, "w":*, "h":*},
+			"b":{"x":*, "y":*, "w":*, "h":*},
+			"c":{"x":*, "y":*, "w":*, "h":*},
+			"d":{"x":*, "y":*, "w":*, "h":*},
+			.....}
 
 ## unsupported
 
