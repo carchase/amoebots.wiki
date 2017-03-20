@@ -20,6 +20,7 @@ The Arduinos return JSON strings containing the results of the request.  The JSO
         "type": "camera"
         "id":  "camera-1"
     }
+
 ## sensor-camera
 
     {
