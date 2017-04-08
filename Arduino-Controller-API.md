@@ -13,7 +13,7 @@ The Arduinos return JSON strings containing the results of the request.  The JSO
         "content": "text",
         "data":  "example message"
     }
-## move-done
+## move-result
 
     {
         "content": "move-result",
@@ -50,14 +50,14 @@ The Arduinos return JSON strings containing the results of the request.  The JSO
         "data": "command not supported"
     }
 # Claimed Robot Commands
-### 1. Forward (content="text")
-### 2. Backward (content="text")
-### 3. Left (content="text")
-### 4. Right (content="text")
-### 5. Arm Up (content="text")
-### 6. Arm Down (content="text")
-### 7. Arm Spin 1 (content="text")
-### 8. Arm Spin 2 (content="text")
+### 1. Forward (content="move-result")
+### 2. Backward (content="move-result")
+### 3. Left (content="move-result")
+### 4. Right (content="move-result")
+### 5. Arm Up (content="move-result")
+### 6. Arm Down (content="move-result")
+### 7. Arm Spin 1 (content="move-result")
+### 8. Arm Spin 2 (content="move-result")
 ### 90. Robot Info (content="robot-info")
 ### 91. Camera Data (content="sensor-info")
 ### 92. Simulator Bot Data (content="sensor-simulator")
