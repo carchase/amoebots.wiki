@@ -18,14 +18,12 @@ The Arduinos return JSON strings containing the results of the request.  The JSO
     {
         "content": "robot-info",
         "type": "camera"
-        "id":  "camera-1"
     }
 
 ## sensor-camera
 
     {
         "content": "sensor-camera",
-        "id": "camera-1"
         "data": 	{"a":{"x":*, "y":*, "w":*, "h":*},
 			"b":{"x":*, "y":*, "w":*, "h":*},
 			"c":{"x":*, "y":*, "w":*, "h":*},
@@ -37,7 +35,6 @@ The Arduinos return JSON strings containing the results of the request.  The JSO
 
     {
         "content": "sensor-simulator",
-        "id": "robot-1",
         "data": { "x":*, "y":*, "heading":* }
     }
 ## unsupported
