@@ -13,6 +13,12 @@ The Arduinos return JSON strings containing the results of the request.  The JSO
         "content": "text",
         "data":  "example message"
     }
+## move-done
+
+    {
+        "content": "move-result",
+        "data": {"success": Boolean, "message": ""}
+    }
 ## robot-info
 
     {
