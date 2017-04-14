@@ -37,7 +37,7 @@ The Arduinos return JSON strings containing the results of the request.  The JSO
 			.....
     }
 
-## sensor-simulator
+## ping
 
     {
         "content": "sensor-simulator",
@@ -60,5 +60,4 @@ The Arduinos return JSON strings containing the results of the request.  The JSO
 ### 8. Arm Spin 2 (content="move-result")
 ### 90. Robot Info (content="robot-info")
 ### 91. Camera Data (content="sensor-info")
-### 92. Simulator Bot Data (content="sensor-simulator")
-### 99. Ping (content="text")
+### 99. Ping (content="ping")
