@@ -40,9 +40,10 @@ The Arduinos return JSON strings containing the results of the request.  The JSO
 ## ping
 
     {
-        "content": "sensor-simulator",
+        "content": "ping",
         "data": { "x":*, "y":*, "heading":* }
     }
+_Note: "data" field is only returned from simulator robots._
 ## unsupported
 
     {
