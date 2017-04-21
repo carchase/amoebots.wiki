@@ -30,10 +30,10 @@ The Arduinos return JSON strings containing the results of the request.  The JSO
 
     {
         "content": "sensor-camera",
-        "data": 	{"a":{"x":*, "y":*, "w":*, "h":*},
-			"b":{"x":*, "y":*, "w":*, "h":*},
-			"c":{"x":*, "y":*, "w":*, "h":*},
-			"d":{"x":*, "y":*, "w":*, "h":*},
+        "data": 	{"a":{"x":*, "y":*, "heading":*},
+			"b":{"x":*, "y":*, "heading":*},
+			"c":{"x":*, "y":*, "heading":*},
+			"d":{"x":*, "y":*, "heading":*},
 			.....
     }
 
