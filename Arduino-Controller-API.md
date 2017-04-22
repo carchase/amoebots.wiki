@@ -60,5 +60,5 @@ _Note: "data" field is only returned from simulator robots._
 ### 7. Arm Spin 1 (content="move-result")
 ### 8. Arm Spin 2 (content="move-result")
 ### 90. Robot Info (content="robot-info")
-### 91. Camera Data (content="sensor-info")
+### 91. Camera Data (content="sensor-camera")
 ### 99. Ping (content="ping")
