@@ -23,8 +23,8 @@ The Arduinos return JSON strings containing the results of the request.  The JSO
 
     {
         "content": "robot-info",
-        "id": "smores1"
-        "type": "camera"
+        "id": String
+        "type": String
     }
 
 ## sensor-camera
